@@ -1,0 +1,28 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Log files
+*.log
+
+# macOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Compiled C++ files (Windows)
+*.exe
+*.obj
+*.o
+
+# Compiled C++ files (Linux/macOS)
+client_cpp/client
+
+# Optional backups or temp files
+*.bak
+*.tmp
