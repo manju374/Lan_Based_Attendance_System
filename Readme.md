@@ -48,7 +48,7 @@ Protocol: HTTP (Port 3000) and TCP (Port 4000)
 
 Clone the repository
 
-git clone https://github.com/yourusername/LAN_Attendance_System.git
+git clone [https://github.com/yourusername/LAN_Attendance_System.git](https://github.com/manju374/Lan_Based_Attendance_System.git)
 cd LAN_Attendance_System
 
 
@@ -113,3 +113,4 @@ HTTPS support for encrypted connections
 Attendance analytics dashboard
 
 Automatic client device registration
+
