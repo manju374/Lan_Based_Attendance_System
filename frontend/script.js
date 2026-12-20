@@ -1,6 +1,6 @@
 async function fetchAttendance() {
   try {
-    const response = await fetch('http://192.168.182.242:3000/api/attendance');
+    const response = await fetch('http://10.240.247.242:3000/api/attendance');
     const data = await response.json();
     const tableBody = document.querySelector('#attendanceTable tbody');
 
