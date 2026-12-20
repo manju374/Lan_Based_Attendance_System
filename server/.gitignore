@@ -4,6 +4,9 @@ node_modules/
 # Environment variables
 .env
 
+# Local TLS certificates and private keys
+ssl/*.pem
+
 # Log files
 *.log
 
